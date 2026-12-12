@@ -1,6 +1,4 @@
 # DOMSCOPE
-DOMSCOPE - Real Estate Web Application
-# DOMSCOPE
 
 DOMSCOPE is a modern real estate web application.
 
