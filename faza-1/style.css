@@ -1,3 +1,7 @@
+/* =========================
+   1. GENERAL SETTINGS
+========================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -6,99 +10,45 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #F5F1E8;
-    color: #172A35;
+    background-color: #101820;
+    color: #F5F1E8;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* =========================
+   2. HEADER
+========================= */
+
+header {
+    background-color: #101820;
+    min-height: 85px;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(213, 174, 103, 0.2);
 }
 
 header h1 {
     color: #D5AE67;
-    font-size: 28px;
-    letter-spacing: 3px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 60px 20px;
-}
-
-.hero h2 {
-    color: #D5AE67;
-    font-size: 48px;
-    margin-bottom: 20px;
-}
-
-.hero p {
-    color: #F5F1E8;
-    font-size: 18px;
-    margin-bottom: 35px;
-}
-
-.button {
-    background-color: #D5AE67;
-    color: #172A35;
-    padding: 15px 30px;
-    text-decoration: none;
-    font-weight: bold;
-    border-radius: 5px;
-    transition: background-color 0.3s ease;
-}
-
-.button:hover {
-    background-color: #F5F1E8;
-}
-
-#properties {
-    padding: 80px 60px;
-    background-color: #F5F1E8;
-    text-align: center;
-}
-
-#properties h2 {
-    font-size: 36px;
-    color: #172A35;
-    margin-bottom: 15px;
-}
-
-#properties p {
-    font-size: 16px;
-    color: #263F49;
-    margin-bottom: 40px;
-}
-
-#property-list {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
-    margin-top: 40px;
-}
-
-#about {
-    background-color: #263F49;
-    padding: 80px 60px;
-    text-align: center;
-}
-
-#about h2 {
-    color: #D5AE67;
-    font-size: 36px;
-    margin-bottom: 20px;
-}
-
-#about p {
-    color: #F5F1E8;
-    font-size: 18px;
+    font-size: 27px;
+    letter-spacing: 4px;
 }
 
 nav {
     display: flex;
+    align-items: center;
     gap: 35px;
 }
 
 nav a {
-    color: #b4a071;
+    color: #E5D2A5;
     text-decoration: none;
-    font-size: 15px;
+    font-size: 14px;
     transition: color 0.3s ease;
 }
 
@@ -106,9 +56,206 @@ nav a:hover {
     color: #D5AE67;
 }
 
-footer {
-    background-color: #172A35;
-    color: #D8C9A7;
+
+/* =========================
+   3. HERO SECTION
+========================= */
+
+.hero {
+    min-height: 650px;
+    padding: 100px 7%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+    background: linear-gradient( 90deg, rgba(16, 24, 32, 0.95) 0%, rgba(16, 24, 32, 0.65) 50%, rgba(16, 24, 32, 0.15) 100%), url("images/hero-house.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h2 {
+    color: #F5F1E8;
+    font-size: clamp(38px, 5vw, 65px);
+    max-width: 700px;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    color: #E5D2A5;
+    font-size: 18px;
+    max-width: 550px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #D5AE67;
+    color: #101820;
+    padding: 16px 32px;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.button:hover {
+    background-color: #F5F1E8;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   4. PROPERTIES SECTION
+========================= */
+
+
+/* PROPERTIES */
+
+#properties {
+    padding: 110px 7%;
+    background-color: #101820;
+}
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto 45px;
     text-align: center;
-    padding: 25px;
+}
+
+.section-label {
+    display: block;
+    color: #D5AE67;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.section-heading h2 {
+    color: #F5F1E8;
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.section-heading p {
+    color: #B9C0C5;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* PROPERTY FILTERS */
+
+.property-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+.filter-button {
+    background: transparent;
+    border: 1px solid rgba(213, 174, 103, 0.35);
+    color: #E5D2A5;
+    padding: 12px 25px;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-button:hover,
+.filter-button.active {
+    background-color: #D5AE67;
+    color: #101820;
+    border-color: #D5AE67;
+}
+
+
+/* PROPERTY LIST */
+
+#property-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+
+/* =========================
+   5. ABOUT SECTION
+========================= */
+
+#about {
+    background-color: #1C2933;
+    padding: 100px 7%;
+    text-align: center;
+}
+
+#about h2 {
+    color: #D5AE67;
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+#about p {
+    color: #E5D2A5;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   6. FOOTER
+========================= */
+
+footer {
+    background-color: #0B1117;
+    color: #B9A77E;
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+    border-top: 1px solid rgba(213, 174, 103, 0.2);
+}
+
+
+/* =========================
+   7. RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 25px 20px;
+    }
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    .hero {
+        min-height: 550px;
+        padding: 70px 25px;
+        background-position: center;
+    }
+    .hero h2 {
+        font-size: 38px;
+    }
+    .hero p {
+        font-size: 16px;
+    }
+    #properties,
+    #about {
+        padding: 65px 25px;
+    }
+    #property-list {
+        grid-template-columns: 1fr;
+    }
 }
